@@ -3,6 +3,7 @@ layout: post
 title: "Verifiable Credentials Are Ready. Are We?"
 subtitle: "The technology is here. Adoption needs a change in how we think."
 description: "HR wanted my national ID emailed to about seven people. One person needed one number. Digital ID can share only what a check needs. Habits haven't caught up."
+share-description: "HR wanted my national ID emailed to about seven people. One person needed one number. Digital ID can share only what a check needs. Habits haven't caught up."
 date: 2026-10-11
 permalink: /verifiable-credentials-are-ready/
 share-img: "/assets/images/og-verifiable-credentials-are-ready.png"

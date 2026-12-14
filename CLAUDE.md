@@ -32,7 +32,8 @@ Posts are written by the `article-writer` plugin, which owns the content and the
 layout: post
 title: "..."              # also <title> and og:title; there is no separate SEO-title field
 subtitle: "..."           # shown under the title and as the home-page blurb
-description: "..."        # SEO; omit to fall back to auto-excerpt
+description: "..."        # RSS feed summary; omit to fall back to the first paragraph
+share-description: "..."  # search snippet and link previews; omit to fall back to subtitle
 date: YYYY-MM-DD
 permalink: /slug/         # permanent once published; inbound links depend on it
 share-img: "/assets/images/og-slug.png"  # OG/social card image; optional
@@ -41,6 +42,10 @@ discuss:                  # optional; map of platform → discussion URL
   linkedin: "https://www.linkedin.com/posts/..."
 ---
 ```
+
+`description` and `share-description` hold the same text. Keep both.
+The theme never reads `description`.
+jekyll-feed never reads `share-description`.
 
 `share-img` must point to a file that exists, stored as `assets/images/og-<slug>.<ext>`.
 A missing file still builds, but every social share shows a broken card.

@@ -2,6 +2,7 @@
 layout: post
 title: "I Ran Three Claude Code Agents as Three Teams — and They Shipped a Real Feature"
 description: "Three Claude Code agents shipped a cross-service payments feature in one ~8-hour session — the workflow, the guardrails, and why being wrong stayed cheap."
+share-description: "Three Claude Code agents shipped a cross-service payments feature in one ~8-hour session — the workflow, the guardrails, and why being wrong stayed cheap."
 subtitle: "A build log: three peer Claude Code instances over an MCP channel — each taking the wheel when it owned the flow — collapsed a three-service payments feature into one ~8-hour session. The workflow, the guardrails, and why being wrong stayed cheap."
 date: 2026-06-18
 permalink: /three-claude-code-instances-one-feature/

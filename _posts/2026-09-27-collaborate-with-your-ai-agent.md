@@ -3,6 +3,7 @@ layout: post
 title: "Your AI Agent Will Carry Out a Weak Plan Very Well"
 subtitle: "Giving orders has always capped a team at one person's thinking. An AI agent doesn't lift that cap. It carries out the order faster."
 description: "A requirements doc, an AI-written architecture, a todos app built in three minutes. Each was an order. Why that fails with AI agents, and what to do instead."
+share-description: "A requirements doc, an AI-written architecture, a todos app built in three minutes. Each was an order. Why that fails with AI agents, and what to do instead."
 date: 2026-09-27 00:00:00 +0530
 permalink: /collaborate-with-your-ai-agent/
 share-img: "/assets/images/og-collaborate-with-your-ai-agent.png"
