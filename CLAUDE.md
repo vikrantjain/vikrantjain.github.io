@@ -23,9 +23,9 @@ All site customization rides on Beautiful Jekyll hooks (`head-extra`/`after-cont
 
 ## Post frontmatter contract
 
-Posts are written by the `article-writer` plugin, which owns the content and the field values. This repo owns how each field renders. The field names and their meanings are the contract between the two.
+Posts are written by the `writer` plugin, which owns the content and the field values. This repo owns how each field renders. The field names and their meanings are the contract between the two.
 
-**Renaming or repurposing a field needs the same change in the plugin's `references/jekyll-blog.md`.** Otherwise the plugin keeps writing the old field and the blog silently ignores it.
+**Renaming or repurposing a field needs the same change in the plugin's `jekyll-blog.md`.** Otherwise the plugin keeps writing the old field and the blog silently ignores it.
 
 ```yaml
 ---
