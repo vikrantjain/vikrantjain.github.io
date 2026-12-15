@@ -8,6 +8,8 @@ date: 2026-12-14
 permalink: /software-built-to-save-effort/
 share-img: "/assets/images/og-software-built-to-save-effort.png"
 tags: [ai, ai-agents, software-architecture, software-engineering, futureofwork, mcp]
+discuss:
+  linkedin: "https://www.linkedin.com/posts/vikrantj_aiagents-artificialintelligence-softwarearchitecture-share-7538289794070528000-De20"
 ---
 
 
