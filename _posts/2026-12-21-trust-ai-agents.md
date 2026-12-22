@@ -8,6 +8,8 @@ date: 2026-12-21
 permalink: /trust-ai-agents/
 share-img: "/assets/images/og-trust-ai-agents.png"
 tags: [ai-agents, ai, ai-security, software-architecture, futureofwork]
+discuss:
+  linkedin: "https://www.linkedin.com/posts/vikrantj_aiagents-artificialintelligence-cybersecurity-share-7541044965158846464-y4DV"
 ---
 
 In early 2024 a finance employee at Arup's Hong Kong office joined a video call with what looked like the company's chief financial officer and several colleagues. The employee had doubts about the request at first and put them aside. Over 15 transfers, the employee sent $25.6 million to fraudsters. The CFO and the colleagues on the call were deepfakes.
